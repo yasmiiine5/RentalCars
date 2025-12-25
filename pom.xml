@@ -11,6 +11,7 @@
     <groupId>com.testProject</groupId>
     <artifactId>CarApp</artifactId>
     <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
     <name>CarApp</name>
     <description>CarApp</description>
     <url/>
@@ -20,6 +21,12 @@
     <developers>
         <developer/>
     </developers>
+    <modules>
+        <module>microservices/rental-service</module>
+        <module>microservices/client-service</module>
+        <module>microservices/car-service</module>
+        <module>discovery-server</module>
+    </modules>
     <scm>
         <connection/>
         <developerConnection/>
